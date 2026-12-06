@@ -34,11 +34,11 @@ no account, and no copy of your strings anywhere but your repository.
 
 ## What your agent gets
 
-**Eleven MCP tools.** `inspect_project` for the state of a project,
+**Fourteen MCP tools.** `inspect_project` for the state of a project,
 `read_translations` and `describe_keys` for what a key says and means,
 `read_key_usage` for where the code calls it, then the three that do the work,
 `prepare_translation_plan`, `validate_translations` and `apply_translations`, plus
-`add_key`, `pluralize_key`, `add_locale` and `set_project_context`.
+`add_key`, `pluralize_key`, `set_key`, `rename_key`, `add_locale`, `set_project_context` and `remove_key`.
 
 Four of the five formats escape, prefix or nest their values, so the bytes on
 disk are not the string. Every read goes through the parser and every write
